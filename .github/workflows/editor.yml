@@ -3,7 +3,7 @@
 name: editor
 
 on:
-  push: {branches: [main]}
+  push: {branches: [master]}
   schedule: [{cron: "0 4 * * *"}]
   workflow_dispatch:
 
